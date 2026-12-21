@@ -1,5 +1,9 @@
 models/*.keras
 models/*.h5
+models/.cache/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Python
 __pycache__/
